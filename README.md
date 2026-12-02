@@ -101,4 +101,13 @@ test/
     └── ShooterGameModelTest.java
 ```
 
+
+## 5. Atribusi AI
+Pengembangan proyek Space Strike : Alien Atttack memanfaatkan bantuan AI (Gemini) sebagai alat bantu diskusi desain arsitektur (MVC, DAO, dan factory), penyusunan dokumentasi README.md dan skrip SQL, serta debugging kode dan konfigurasi pengujian.
+Seluruh kode sumber, integrasi basis data, pengujian, dan verifikasi fungsionalitas telah diperiksa dan disesuaikan oleh pengembang (Muhammad Akmal Aufariandi — 2505181065).
+
+
+
+
+
 ![Class Diagram Space Strike : Alien Atttack](class-diagram.png)
