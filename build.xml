@@ -70,4 +70,12 @@
     nbproject/build-impl.xml file. 
 
     -->
+<target name="-post-jar">
+        <jar destfile="${dist.jar}" update="true">
+            <manifest>
+                <attribute name="Main-Class" value="view.ShooterMainFrame"/>
+            </manifest>
+            <zipgroupfileset dir="${basedir}" includes="**/mysql-connector-j-26.10.0.jar" excludes="${build.dir}/**,${dist.dir}/**"/>
+        </jar>
+    </target>
 </project>
